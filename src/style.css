@@ -366,7 +366,7 @@ dialog:not([open]) .d-words { view-transition-name: none; }
   & section { height: 100%; padding: 44px 0 28px; margin-right: 13vw; display: flex; align-items: stretch; gap: 9vw; }
   & .punched { width: calc(var(--cols) * var(--dot)); }
 
-  & .hero { padding-left: 56px; margin-right: 16vw; align-items: center; gap: 5vw; --dot: min(calc(var(--h) / 17.5), 2vw, 30px); }
+  & .hero { padding-left: 56px; margin-right: 16vw; align-items: center; gap: 5vw; --dot: min(calc(var(--h) / 17.5), 1.8vw, 30px); }
   & .hero h1 { gap: calc(var(--dot) * 2); }
   & .hero h1 .punched:last-child { width: calc(var(--cols) * var(--dot)); }
   & .hero .pitch { width: 330px; gap: 28px; }

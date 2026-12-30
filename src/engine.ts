@@ -9,7 +9,7 @@ import { LANES, score, toggleEdit } from "./tune";
 interface Hole { at: number; cross: number; deg: number; chord: boolean; el: Element }
 
 const $ = <T extends Element = HTMLElement>(s: string) => document.querySelector<T>(s)!;
-const wide = matchMedia("(min-width: 900px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)");
+const wide = matchMedia("(min-width: 1160px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)");
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 const PLAY_SPEED = 170; // px per second
 const STEP = 46; // px between steps of the tune
