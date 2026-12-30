@@ -17,3 +17,5 @@ npm run build    # type-check and build to dist/
 - **How the theme was chosen:** `THEME.md`. How the interactive features were chosen: `UPGRADES.md`.
 
 `dist/` is a static site and works on GitHub Pages, Netlify, Vercel or Cloudflare Pages.
+
+- **Live site:** https://colin-xie.vercel.app. Pushing to `main` redeploys it.
